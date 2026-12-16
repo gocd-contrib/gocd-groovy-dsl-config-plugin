@@ -30,7 +30,7 @@ final Map<String, String> libraries = [
   groovy              : 'org.apache.groovy:groovy:6.0.0',
   guava               : 'com.google.guava:guava:33.8.0-jre',
   hibernateValidator  : 'org.hibernate.validator:hibernate-validator:9.2.0.Final',
-  jacksonBom          : 'com.fasterxml.jackson:jackson-bom:2.23.0',
+  jacksonBom          : 'com.fasterxml.jackson:jackson-bom:2.23.1',
   jakartaValidationApi: 'jakarta.validation:jakarta.validation-api:3.1.1',
   jcommander          : 'com.beust:jcommander:1.82',
   jhighlight          : 'org.codelibs:jhighlight:2.0.0',
