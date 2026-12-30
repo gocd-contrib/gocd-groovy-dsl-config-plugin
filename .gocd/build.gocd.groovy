@@ -129,7 +129,7 @@ GoCD.script {
                   workingDir = "groovy"
                 }
                 bash {
-                  commandString = 'gpg --quiet --batch --passphrase-file gpg-passphrase --output - ../signing-keys/gpg-keys.pem.gpg | gpg --import --batch --quiet'
+                  commandString = 'gpg --no-keyring --quiet --batch --passphrase-file gpg-passphrase --output - ../signing-keys/gpg-keys.pem.gpg | gpg --import --batch --quiet'
                   workingDir = "groovy"
                 }
                 bash {
